@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- 1. Target Framework: Updated to net9.0 to match an available runtime on the user's system (9.0.3 was found). -->
+    <TargetFramework>net9.0</TargetFramework> 
+    
+    <!-- 2. Nullable Reference Types: Enables compile-time null safety checks. -->
+    <Nullable>enable</Nullable> 
+    
+    <!-- 3. Implicit Usings: Automatically includes common namespaces (like System.Threading.Tasks). -->
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 4. Package References: Adds necessary NuGet packages. -->
+    
+    <!-- Provides core Web API components and minimal hosting model support. -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" /> 
+    
+    <!-- This package provides the AddSwaggerGen, UseSwagger, and UseSwaggerUI extension methods. -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" /> 
+  </ItemGroup>
+
+</Project>
