@@ -1,13 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <!-- 1. Target Framework: Updated to net9.0 to match an available runtime on the user's system (9.0.3 was found). -->
     <TargetFramework>net9.0</TargetFramework> 
-    
-    <!-- 2. Nullable Reference Types: Enables compile-time null safety checks. -->
     <Nullable>enable</Nullable> 
-    
-    <!-- 3. Implicit Usings: Automatically includes common namespaces (like System.Threading.Tasks). -->
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
